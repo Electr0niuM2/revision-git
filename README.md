@@ -1,4 +1,4 @@
-# Révision Git -- version A
+# Révision Git -- version B
 je suis la
 et non
 salut je suis le nouveau de la branche
